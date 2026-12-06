@@ -1,0 +1,16 @@
+# typed-id
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [typed-id-derive](https://docs.rs/typed-id-derive): v?, 
+- [typedids](https://docs.rs/typedids): v?, 
+- [typed-id-new](https://docs.rs/typed-id-new): v?, 
+
+## Docs
+
+- [typed-id site](https://typed-id.wyattau.com/)
+- [Source](https://github.com/WyattAu/typed-id)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
