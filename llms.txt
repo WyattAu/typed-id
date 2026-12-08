@@ -1,12 +1,12 @@
 # typed-id
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Type-safe ID newtypes via derive macro. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [typed-id-derive](https://docs.rs/typed-id-derive): v?, 
-- [typedids](https://docs.rs/typedids): v?, 
-- [typed-id-new](https://docs.rs/typed-id-new): v?, 
+- [typed-id-derive](https://docs.rs/typed-id-derive): v0.1.2, Type-safe ID newtypes via derive macro
+- [typedids](https://docs.rs/typedids): v0.1.0, Type-safe ID newtypes via derive macro
+- [typed-id-new](https://docs.rs/typed-id-new): v0.0.0, Type-safe ID newtypes via derive macro
 
 ## Docs
 
