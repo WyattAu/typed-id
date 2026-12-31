@@ -5,3 +5,9 @@ resolver = "2"
 [workspace.lints.clippy]
 unwrap_used = "warn"
 expect_used = "warn"
+
+# Estate release profile canon (OMNI-CORE "Release profile canon").
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
